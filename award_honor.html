@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Award Honor / XP</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0e0e11;
+      color: #fff;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    form {
+      background: #1a1a22;
+      padding: 20px;
+      border-radius: 8px;
+      width: 320px;
+    }
+    input, textarea, button {
+      width: 100%;
+      margin-top: 10px;
+      padding: 8px;
+      border-radius: 4px;
+      border: none;
+    }
+    button {
+      background: #5865F2;
+      color: white;
+      font-weight: bold;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+<form method="POST" action="award_honor.php">
+  <h2>Award XP</h2>
+
+  <input type="number" name="player_id" placeholder="Player ID" required>
+  <input type="number" name="honor_points" placeholder="XP Amount (e.g. 20000)" required>
+  <textarea name="reason" placeholder="Reason (e.g. Nostalgia Night 2x)" required></textarea>
+
+  <button type="submit">Submit</button>
+</form>
+
+</body>
+</html>
